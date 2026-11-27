@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ScholaCBT</string>
+    <string name="portal_subtitle">Offline-First School CBT &amp; Exam Platform</string>
+    <string name="login_cta">Sign In to Portal</string>
+    <string name="user_id_label">User / Student ID</string>
+    <string name="pin_password_label">Password or PIN</string>
+    <string name="exam_submit_confirm_title">Submit Exam Now?</string>
+    <string name="exam_offline_saved">Saved locally • Ready to sync</string>
+    <string name="exam_online_synced">Connected • Auto-saved</string>
+    <string name="tab_leave_warning_title">Exam Focus Warning</string>
+    <string name="results_pending_release">Results awaiting teacher release</string>
+    <string name="cd_school_banner">Secondary school CBT examination hall illustration</string>
+    <string name="cd_question_diagram">Question reference diagram</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_theme">Toggle display theme</string>
+</resources>

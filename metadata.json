@@ -1,0 +1,6 @@
+{
+  "name": "ScholaCBT",
+  "description": "Offline-first secondary school Computer-Based Test (CBT) app for WAEC/JAMB/NECO mock exams, termly assessments, question banks, and instant analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
